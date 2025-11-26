@@ -1,0 +1,67 @@
+body {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background:url(https://static.vecteezy.com/system/resources/previews/006/395/905/non_2x/modern-wavy-lines-abstract-background-dark-blue-gradient-background-design-for-poster-banner-web-free-vector.jpg) center/cover no-repeat fixed;
+    z-index: -2;
+}
+header {
+    position: fixed;
+    top: 40px;
+    left: 60px;
+    right: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    pointer-events: none;
+}
+header > * {
+    pointer-events: auto;
+    margin: 0;
+    color: white;
+}
+.SP {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.help {
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+main {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      z-index: 5;
+      color: white;
+    }
+.coming { 
+    font-size: 4rem; 
+    font-weight: 900; 
+    letter-spacing: 5px; 
+    margin: 20px 0; 
+}
+    
+.countdown { 
+    font-size: 2rem; 
+    font-weight: bold; 
+    letter-spacing: 5px; 
+    margin: 40px 0; 
+}
+.scroll {
+      position: absolute;
+      bottom: 40px;
+      left: 45%;
+      font-size: 1.2rem;
+      opacity: 0.6;
+      animation: bounce 2s infinite;
+      color: white;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
